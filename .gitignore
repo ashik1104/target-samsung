@@ -1,0 +1,28 @@
+# Ignore VSCode settings folder
+.vscode/
+
+# Ignore all executable files
+*.exe
+
+# Common system files to ignore
+.DS_Store
+Thumbs.db
+
+# Node.js dependencies (if applicable)
+node_modules/
+
+# Python cache files (if applicable)
+__pycache__/
+*.py[cod]
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Build and distribution folders (common examples)
+dist/
+build/
+
+# Ignore environment files (optional, for secrets)
+.env
